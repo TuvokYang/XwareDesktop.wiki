@@ -9,7 +9,7 @@
 4. 导致系统完全卡死(正常运行时遇见过一次, 调试时遇见N次...)
 
 ### 安装说明
-编译依赖项
+编译依赖见[编译说明](https://github.com/yyk123/XwareDesktop/wiki/%E7%BC%96%E8%AF%91%E8%AF%B4%E6%98%8E)
 
 `make `
 
