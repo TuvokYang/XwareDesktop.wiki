@@ -8,9 +8,3 @@
 3. XwareDesktop使用[http://yuancheng.xunlei.com/3](http://yuancheng.xunlei.com/3)作为前端, 该站点无法建立磁力链接任务... 但[http://yuancheng.xunlei.com/](http://yuancheng.xunlei.com/)可以正常建立磁力链接任务
 4. 导致系统完全卡死(正常运行时遇见过一次, 调试时遇见N次...)
 5. 计划任务不能用
-## 安装说明
-编译依赖见[编译说明](https://github.com/yyk123/XwareDesktop/wiki/%E7%BC%96%E8%AF%91%E8%AF%B4%E6%98%8E)
-
-`make `
-
-`sudo make install`
