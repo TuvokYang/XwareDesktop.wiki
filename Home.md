@@ -1,6 +1,6 @@
 ## 说明
 该版本fork至Xinkai的[XwareDesktop](https://github.com/Xinkai/XwareDesktop), 针对Ubuntu 16.04 Unity 桌面进行了升级修改.
-现在基本可以使用了,下载功能没有问题了. 
+现在基本可以使用了, 下载功能没有问题了. 
 
 ## 已知bug:
 1. 窗口关闭按钮不能设置关闭时最小化(最小化按钮可以正常最小化)
