@@ -1,5 +1,5 @@
 ## 说明
-该版本fork至Xinkai的[XwareDesktop](https://github.com/Xinkai/XwareDesktop), 针对Ubuntu 16.04 Unity 桌面进行了升级修改.
+该版本fork至Xinkai的[XwareDesktop](https://github.com/Xinkai/XwareDesktop), 针对Ubuntu 16.04 进行了升级修改.
 现在基本可以使用了, 下载功能没有问题了. 
 
 ## 已知bug:
