@@ -6,4 +6,4 @@
 
 1. 网站上的下载任务会卡到99.xx%, 但是实际已经下载完成
 1. XwareDesktop使用[http://yuancheng.xunlei.com/3](http://yuancheng.xunlei.com/3)作为前端, 该站点无法建立磁力链接任务... 但[http://yuancheng.xunlei.com/](http://yuancheng.xunlei.com/)可以正常建立磁力链接任务
-1. 计划任务使用不正常，可能会导致系统无法登出或关机，请退出迅雷，再登出或关机
+1. 计划任务使用不正常，可能会导致系统无法登出或关机，请退出迅雷，再登出或关机（不影响下载功能，近期不会修复此bug）
